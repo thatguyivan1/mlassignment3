@@ -1,0 +1,155 @@
+{
+  "yeast": {
+    "dataset_name": "Yeast",
+    "dataset_shape": [
+      1484,
+      8
+    ],
+    "num_classes": 10,
+    "statistical_comparison": {
+      "baseline_mean": 0.437055660476431,
+      "baseline_std": 0.10611221908766039,
+      "incremental_mean": 0.4764254400986497,
+      "incremental_std": 0.07062872823567412,
+      "absolute_improvement": 0.03936977962221866,
+      "percent_improvement": 9.007955549483553,
+      "t_statistic": 1.3069561820201105,
+      "p_value": 0.22363254319750522,
+      "significant": false,
+      "significance_level": "ns"
+    },
+    "minority_analysis": {
+      "1": {
+        "sample_count": 5,
+        "baseline_f1_mean": 0.4666666666666666,
+        "baseline_f1_std": 0.47609522856952335,
+        "incremental_f1_mean": 0.5833333333333333,
+        "incremental_f1_std": 0.4166666666666667,
+        "improvement_percent": 24.999999999999996
+      },
+      "8": {
+        "sample_count": 20,
+        "baseline_f1_mean": 0.40539682539682537,
+        "baseline_f1_std": 0.2295922969677087,
+        "incremental_f1_mean": 0.4644444444444445,
+        "incremental_f1_std": 0.11714285714285713,
+        "improvement_percent": 14.565387627251392
+      },
+      "9": {
+        "sample_count": 30,
+        "baseline_f1_mean": 0.0,
+        "baseline_f1_std": 0.0,
+        "incremental_f1_mean": 0.0,
+        "incremental_f1_std": 0.0,
+        "improvement_percent": 0
+      }
+    },
+    "baseline_architecture": "(100,)",
+    "incremental_architecture": "(51,)",
+    "avg_baseline_time": 0.37207803726196287,
+    "avg_incremental_time": 3.618066191673279,
+    "avg_total_stages": 38.0
+  },
+  "glass": {
+    "dataset_name": "Glass",
+    "dataset_shape": [
+      214,
+      9
+    ],
+    "num_classes": 6,
+    "statistical_comparison": {
+      "baseline_mean": 0.30918413159610814,
+      "baseline_std": 0.08960937999290877,
+      "incremental_mean": 0.5132446047689155,
+      "incremental_std": 0.11129376867022735,
+      "absolute_improvement": 0.2040604731728074,
+      "percent_improvement": 65.99965920611174,
+      "t_statistic": 5.939953240973945,
+      "p_value": 0.0002180259516247507,
+      "significant": true,
+      "significance_level": "**"
+    },
+    "minority_analysis": {
+      "4": {
+        "sample_count": 9,
+        "baseline_f1_mean": 0.06666666666666667,
+        "baseline_f1_std": 0.19999999999999998,
+        "incremental_f1_mean": 0.6266666666666667,
+        "incremental_f1_std": 0.4239496825489239,
+        "improvement_percent": 840.0
+      },
+      "3": {
+        "sample_count": 13,
+        "baseline_f1_mean": 0.19666666666666668,
+        "baseline_f1_std": 0.23402279091290804,
+        "incremental_f1_mean": 0.3466666666666667,
+        "incremental_f1_std": 0.31664912232101117,
+        "improvement_percent": 76.27118644067795
+      },
+      "2": {
+        "sample_count": 17,
+        "baseline_f1_mean": 0.0,
+        "baseline_f1_std": 0.0,
+        "incremental_f1_mean": 0.0,
+        "incremental_f1_std": 0.0,
+        "improvement_percent": 0
+      }
+    },
+    "baseline_architecture": "(100,)",
+    "incremental_architecture": "linear",
+    "avg_baseline_time": 0.05864152908325195,
+    "avg_incremental_time": 0.034650993347167966,
+    "avg_total_stages": 4.0
+  },
+  "wine_red": {
+    "dataset_name": "Wine Red",
+    "dataset_shape": [
+      1599,
+      11
+    ],
+    "num_classes": 6,
+    "statistical_comparison": {
+      "baseline_mean": 0.2535238544830847,
+      "baseline_std": 0.01246905729595173,
+      "incremental_mean": 0.2565008975499116,
+      "incremental_std": 0.013375477254672453,
+      "absolute_improvement": 0.0029770430668269454,
+      "percent_improvement": 1.1742654642486812,
+      "t_statistic": 0.647543117215347,
+      "p_value": 0.5334480273501376,
+      "significant": false,
+      "significance_level": "ns"
+    },
+    "minority_analysis": {
+      "0": {
+        "sample_count": 10,
+        "baseline_f1_mean": 0.0,
+        "baseline_f1_std": 0.0,
+        "incremental_f1_mean": 0.0,
+        "incremental_f1_std": 0.0,
+        "improvement_percent": 0
+      },
+      "5": {
+        "sample_count": 18,
+        "baseline_f1_mean": 0.0,
+        "baseline_f1_std": 0.0,
+        "incremental_f1_mean": 0.0,
+        "incremental_f1_std": 0.0,
+        "improvement_percent": 0
+      },
+      "1": {
+        "sample_count": 53,
+        "baseline_f1_mean": 0.0,
+        "baseline_f1_std": 0.0,
+        "incremental_f1_mean": 0.0,
+        "incremental_f1_std": 0.0,
+        "improvement_percent": 0
+      }
+    },
+    "baseline_architecture": "(100,)",
+    "incremental_architecture": "(100,)",
+    "avg_baseline_time": 0.29578702449798583,
+    "avg_incremental_time": 7.441470336914063,
+    "avg_total_stages": 98.1
+  }
+}
